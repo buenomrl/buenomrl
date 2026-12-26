@@ -20,9 +20,12 @@ I'm Murillo, founder of **BRDev Studio**, a full-stack developer and visual desi
 
 My most ambitious project is **Project SPARK**: Lineage 2 running on Unity 6, with a Java server, launcher and website that I develop on my own.
 
-I also create complete NuvemShop stores, visual identities, landing pages, social media content, video edits and AI-generated product photos, so a business gets everything it needs in one place.
+I also created **[BRDGym](https://brdgym-site.vercel.app)**, a gym management system with a student app for Android and iOS and a web panel for trainers and administrators.
+
+On the creative side, I make complete NuvemShop stores, visual identities, landing pages, social media content, video edits and AI-generated product photos, so a business gets everything it needs in one place.
 
 - 🎮 **Building now:** [Project SPARK](https://www.l2spark.com)
+- 🏋️ **Own product:** [BRDGym](https://brdgym-site.vercel.app)
 - 🌐 **Portfolio:** [www.brdevstudio.com.br](https://www.brdevstudio.com.br)
 - 📍 **Brazil**
 - 💼 **Open to freelance projects**
